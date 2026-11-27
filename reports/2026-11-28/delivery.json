@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "projects": {
+    "Kavach": {
+      "stage": "Generated",
+      "updatedAt": null,
+      "reportHash": "8b97c44f84da52a967a40644d5686bd1e9b7bfd9211f2940913a4b74782f4d16"
+    },
+    "Ledger": {
+      "stage": "Generated",
+      "updatedAt": null,
+      "reportHash": "d3031b611bc20aca396fdfe9e5ece625364827eadd9330d5dc09b9bb8721543b"
+    }
+  }
+}
